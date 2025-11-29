@@ -1,0 +1,89 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #1e1e1e;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+/* Stats */
+.stats {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+/* Game Board */
+#game-board {
+    width: 360px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Cards */
+.card {
+    width: 80px;
+    height: 80px;
+    background: #2c2c2c;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.2s;
+}
+
+.card.matched {
+    background: #4caf50;
+    color: white;
+}
+
+.card.flipped {
+    background: #424242;
+}
+
+/* Restart Button */
+#restart-btn {
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: #2196f3;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#restart-btn:hover {
+    background: #1976d2;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    #game-board {
+        width: 300px;
+    }
+
+    .card {
+        width: 65px;
+        height: 65px;
+        font-size: 1.6rem;
+    }
+}

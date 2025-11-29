@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Finder</title>
+</head>
+
+<body>
+
+    <h1 class="title">🌦️ Weather Finder</h1>
+
+    <!-- STEP 1: City Search Section -->
+    <div class="search-box">
+        <input id="city-input" type="text" placeholder="Enter city name..." />
+        <button id="search-btn">Search</button>
+    </div>
+
+    <!-- STEP 2: Weather Result Box -->
+    <div id="weather-result" class="weather-card hidden">
+        <h2 id="city-name"></h2>
+        <p id="temp"></p>
+        <p id="windspeed"></p>
+    </div>
+
+    <!-- STEP 3: Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- JS Files -->
+    <script src="weatherPage.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

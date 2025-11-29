@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #1e1e1e;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: 0 auto 30px;
+}
+
+.form-container input {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+#add-btn {
+    padding: 12px;
+    border: none;
+    background: #2196f3;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#add-btn:hover {
+    background: #1976d2;
+}
+
+.sub-title {
+    font-size: 1.5rem;
+    margin: 25px 0;
+}
+
+.bookmarks {
+    max-width: 450px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bookmark-item {
+    background: #2c2c2c;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bookmark-title {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.bookmark-category {
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+.bookmark-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.open-btn {
+    background: #4caf50;
+    color: white;
+}
+
+.delete-btn {
+    background: #f44336;
+    color: white;
+}

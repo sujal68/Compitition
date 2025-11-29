@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Load UI Structure -->
+    <script src="bookmarkPage.js"></script>
+
+    <script>
+        function createElement(node) {
+            const el = document.createElement(node.tag);
+
+            if (node.attrs) {
+                for (let key in node.attrs) {
+                    el.setAttribute(key, node.attrs[key]);
+                }
+            }
+
+            if (node.children) {
+                node.children.forEach(child => {
+                    if (typeof child === "string") {
+                        el.appendChild(document.createTextNode(child));
+                    } else {
+                        el.appendChild(createElement(child));
+                    }
+                });
+            }
+
+            return el;
+        }
+
+        // Inject UI
+        document.body.appendChild(createElement(bookmarkPage));
+    </script>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
